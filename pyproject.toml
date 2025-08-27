@@ -1,0 +1,23 @@
+[project]
+name = "ensemble-judge-test"
+version = "0.1.0"
+description = "A framework for evaluating LLM judges using single, critic, and ensemble approaches"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+keywords = ["llm", "evaluation", "judge", "ensemble", "ai"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "datasets>=4.0.0",
+    "litellm>=1.76.0",
+    "pandas>=2.3.2",
+    "pydantic>=2.11.7",
+]
